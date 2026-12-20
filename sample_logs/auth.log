@@ -1,0 +1,3 @@
+Dec 20 10:15:01 ubuntu sshd[1234]: Failed password for root from 192.168.56.101 port 52144 ssh2
+Dec 20 10:15:03 ubuntu sshd[1234]: Failed password for admin from 192.168.56.101 port 52146 ssh2
+Dec 20 10:15:05 ubuntu sshd[1234]: Accepted password for user1 from 192.168.56.20 port 40022 ssh2
